@@ -1,8 +1,129 @@
 {
-  "updated_at": "2026-12-01 04:45",
+  "updated_at": "2026-12-01 07:56",
   "base_date": "20261201",
-  "total_fetched": 7,
+  "total_fetched": 24,
   "items": [
+    {
+      "name": "한화에어로스페이스",
+      "code": "012450",
+      "market": "코스피",
+      "title": "[기재정정]생산중단",
+      "filer": "한화에어로스페이스",
+      "tag": "기타",
+      "cls": "warn",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800011",
+      "rcept_no": "20261201800011"
+    },
+    {
+      "name": "삼성에스디에스",
+      "code": "018260",
+      "market": "코스피",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "조경",
+      "tag": "지분",
+      "cls": "dn",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000013",
+      "rcept_no": "20261201000013"
+    },
+    {
+      "name": "광진실업",
+      "code": "026910",
+      "market": "코스닥",
+      "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+      "filer": "광진실업",
+      "tag": "자금조달",
+      "cls": "vio",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000011",
+      "rcept_no": "20261201000011"
+    },
+    {
+      "name": "삼성전자",
+      "code": "005930",
+      "market": "코스피",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "최선영",
+      "tag": "지분",
+      "cls": "dn",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000010",
+      "rcept_no": "20261201000010"
+    },
+    {
+      "name": "광진실업",
+      "code": "026910",
+      "market": "코스닥",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "filer": "광진실업",
+      "tag": "자금조달",
+      "cls": "vio",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000008",
+      "rcept_no": "20261201000008"
+    },
+    {
+      "name": "삼성전자",
+      "code": "005930",
+      "market": "코스피",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "SONG JOOYOUNG",
+      "tag": "지분",
+      "cls": "dn",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000007",
+      "rcept_no": "20261201000007"
+    },
+    {
+      "name": "광진실업",
+      "code": "026910",
+      "market": "코스닥",
+      "title": "[기재정정]주요사항보고서(유상증자결정)",
+      "filer": "광진실업",
+      "tag": "자금조달",
+      "cls": "vio",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000006",
+      "rcept_no": "20261201000006"
+    },
+    {
+      "name": "삼성SDI",
+      "code": "006400",
+      "market": "코스피",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "박찬갑",
+      "tag": "지분",
+      "cls": "dn",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000005",
+      "rcept_no": "20261201000005"
+    },
+    {
+      "name": "삼성전자",
+      "code": "005930",
+      "market": "코스피",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "형승용",
+      "tag": "지분",
+      "cls": "dn",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000004",
+      "rcept_no": "20261201000004"
+    },
+    {
+      "name": "삼성전자",
+      "code": "005930",
+      "market": "코스피",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "길민선",
+      "tag": "지분",
+      "cls": "dn",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000003",
+      "rcept_no": "20261201000003"
+    },
+    {
+      "name": "코아스템켐온",
+      "code": "166480",
+      "market": "코스닥",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "filer": "코아스템켐온",
+      "tag": "자금조달",
+      "cls": "vio",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000001",
+      "rcept_no": "20261201000001"
+    },
     {
       "name": "모아데이타",
       "code": "288980",
@@ -70,6 +191,17 @@
       "rcept_no": "20261130001801"
     },
     {
+      "name": "HD현대중공업",
+      "code": "329180",
+      "market": "코스피",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "설귀훈",
+      "tag": "지분",
+      "cls": "dn",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001798",
+      "rcept_no": "20261130001798"
+    },
+    {
       "name": "셀루메드",
       "code": "049180",
       "market": "코스닥",
@@ -79,6 +211,28 @@
       "cls": "vio",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001795",
       "rcept_no": "20261130001795"
+    },
+    {
+      "name": "광진실업",
+      "code": "026910",
+      "market": "코스닥",
+      "title": "[첨부정정]주요사항보고서(유상증자결정)",
+      "filer": "광진실업",
+      "tag": "자금조달",
+      "cls": "vio",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001794",
+      "rcept_no": "20261130001794"
+    },
+    {
+      "name": "삼성물산",
+      "code": "028260",
+      "market": "코스피",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "filer": "표유경",
+      "tag": "지분",
+      "cls": "dn",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001793",
+      "rcept_no": "20261130001793"
     }
   ]
 }
