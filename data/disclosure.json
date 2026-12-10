@@ -1,62 +1,29 @@
 {
-  "updated_at": "2026-12-10 09:23",
-  "base_date": "20261210",
-  "total_fetched": 8,
+  "updated_at": "2026-12-11 08:36",
+  "base_date": "20261211",
+  "total_fetched": 5,
   "items": [
     {
-      "name": "우진플라임",
-      "code": "049800",
-      "market": "코스피",
-      "title": "자산재평가결과(자율공시)",
-      "filer": "우진플라임",
-      "tag": "기타",
-      "cls": "warn",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800072",
-      "rcept_no": "20261210800072"
-    },
-    {
-      "name": "파미셀",
-      "code": "005690",
-      "market": "코스피",
-      "title": "단일판매ㆍ공급계약체결",
-      "filer": "파미셀",
-      "tag": "계약",
-      "cls": "ok",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800069",
-      "rcept_no": "20261210800069"
-    },
-    {
-      "name": "링네트",
-      "code": "042500",
+      "name": "삼진엘앤디",
+      "code": "054090",
       "market": "코스닥",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "filer": "전성훈",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "filer": "이명종",
       "tag": "지분",
       "cls": "dn",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000013",
-      "rcept_no": "20261210000013"
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000013",
+      "rcept_no": "20261211000013"
     },
     {
-      "name": "엔에이치스팩32호",
-      "code": "0054V0",
+      "name": "아미코젠",
+      "code": "092040",
       "market": "코스닥",
-      "title": "주식등의대량보유상황보고서(약식)",
-      "filer": "이제휘",
-      "tag": "지분",
-      "cls": "dn",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000539",
-      "rcept_no": "20261209000539"
-    },
-    {
-      "name": "한국알콜",
-      "code": "017890",
-      "market": "코스닥",
-      "title": "[기재정정]자기주식취득결과보고서",
-      "filer": "한국알콜",
-      "tag": "자사주",
-      "cls": "dn",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000538",
-      "rcept_no": "20261209000538"
+      "title": "주요사항보고서(유상증자결정)",
+      "filer": "아미코젠",
+      "tag": "자금조달",
+      "cls": "vio",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000003",
+      "rcept_no": "20261211000003"
     }
   ]
 }
