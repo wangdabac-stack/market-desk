@@ -1,388 +1,373 @@
 {
-  "updated_at": "2026-12-29 05:23",
-  "base_date": "20261228",
+  "updated_at": "2026-12-30 00:29",
+  "base_date": "20261229",
   "indices": [
     {
       "name": "코스피",
-      "close": 5139.09,
-      "diff": -107.34,
-      "rate": -2.05
+      "close": 5238.44,
+      "diff": 99.35,
+      "rate": 1.93
     },
     {
       "name": "코스닥",
-      "close": 737.7,
-      "diff": 0.47,
-      "rate": 0.06
+      "close": 761.8,
+      "diff": 24.1,
+      "rate": 3.27
     },
     {
       "name": "코스피200",
-      "close": 784.95,
-      "diff": -18.66,
-      "rate": -2.32
+      "close": 800.17,
+      "diff": 15.22,
+      "rate": 1.94
     }
   ],
   "summary": {
-    "total_value": 210714,
-    "kospi_value": 138966,
-    "kosdaq_value": 71748,
-    "net_foreign": 7358,
-    "net_institution": 20170
+    "total_value": 215506,
+    "kospi_value": 128562,
+    "kosdaq_value": 86944,
+    "net_foreign": -2489,
+    "net_institution": -349
   },
   "top_value": [
     {
       "name": "삼성전자",
       "code": "005930",
       "market": "코스피",
-      "close": 178700,
-      "rate": -2.72,
-      "value": 35304
+      "close": 181100,
+      "rate": 1.34,
+      "value": 25739
     },
     {
       "name": "SK하이닉스",
       "code": "000660",
       "market": "코스피",
-      "close": 1134000,
-      "rate": -3.74,
-      "value": 31412
-    },
-    {
-      "name": "삼성전자우",
-      "code": "005935",
-      "market": "코스피",
-      "close": 153100,
-      "rate": -2.48,
-      "value": 8517
+      "close": 1157000,
+      "rate": 2.03,
+      "value": 25156
     },
     {
       "name": "엔키화이트햇",
       "code": "0091L0",
       "market": "코스닥",
-      "close": 105200,
-      "rate": 4.26,
-      "value": 5104
+      "close": 109500,
+      "rate": 4.09,
+      "value": 7781
     },
     {
-      "name": "안랩",
-      "code": "053800",
-      "market": "코스닥",
-      "close": 410000,
-      "rate": 14.53,
-      "value": 5034
-    },
-    {
-      "name": "삼성전기",
-      "code": "009150",
+      "name": "삼성전자우",
+      "code": "005935",
       "market": "코스피",
-      "close": 917000,
-      "rate": -2.45,
-      "value": 4512
-    },
-    {
-      "name": "현대차",
-      "code": "005380",
-      "market": "코스피",
-      "close": 311000,
-      "rate": -4.75,
-      "value": 2880
+      "close": 150600,
+      "rate": -1.63,
+      "value": 7493
     },
     {
       "name": "제논",
       "code": "0158J0",
       "market": "코스닥",
-      "close": 29700,
-      "rate": 29.98,
-      "value": 2373
+      "close": 38600,
+      "rate": 29.97,
+      "value": 5920
     },
     {
-      "name": "LG씨엔에스",
-      "code": "064400",
-      "market": "코스피",
-      "close": 106100,
-      "rate": 1.24,
-      "value": 2298
-    },
-    {
-      "name": "SK스퀘어",
-      "code": "402340",
-      "market": "코스피",
-      "close": 690000,
-      "rate": -3.36,
-      "value": 2005
-    },
-    {
-      "name": "KH바텍",
-      "code": "060720",
+      "name": "안랩",
+      "code": "053800",
       "market": "코스닥",
-      "close": 18730,
-      "rate": 15.12,
-      "value": 1817
+      "close": 379500,
+      "rate": -7.44,
+      "value": 5904
     },
     {
-      "name": "인터엑스",
-      "code": "480200",
-      "market": "코스닥",
-      "close": 11790,
-      "rate": 9.17,
-      "value": 1744
-    },
-    {
-      "name": "셀트리온",
-      "code": "068270",
+      "name": "삼성전기",
+      "code": "009150",
       "market": "코스피",
-      "close": 222000,
-      "rate": 4.72,
-      "value": 1695
-    },
-    {
-      "name": "LS에코에너지",
-      "code": "229640",
-      "market": "코스피",
-      "close": 54800,
-      "rate": 21.78,
-      "value": 1624
+      "close": 921000,
+      "rate": 0.44,
+      "value": 4277
     },
     {
       "name": "삼성SDI",
       "code": "006400",
       "market": "코스피",
-      "close": 420500,
-      "rate": -1.64,
-      "value": 1598
+      "close": 470500,
+      "rate": 11.89,
+      "value": 4023
     },
     {
-      "name": "현대모비스",
-      "code": "012330",
+      "name": "한화솔루션",
+      "code": "009830",
       "market": "코스피",
-      "close": 450500,
-      "rate": -2.17,
-      "value": 1382
+      "close": 27200,
+      "rate": 19.82,
+      "value": 3509
     },
     {
-      "name": "로보티즈",
-      "code": "108490",
+      "name": "인터엑스",
+      "code": "480200",
       "market": "코스닥",
-      "close": 286500,
-      "rate": 7.91,
-      "value": 1286
+      "close": 14950,
+      "rate": 26.8,
+      "value": 2959
     },
     {
-      "name": "LIG디펜스앤에어로스페이스",
-      "code": "079550",
-      "market": "코스피",
-      "close": 429000,
-      "rate": -0.35,
-      "value": 1208
+      "name": "KH바텍",
+      "code": "060720",
+      "market": "코스닥",
+      "close": 20750,
+      "rate": 10.78,
+      "value": 2646
     },
     {
-      "name": "LG전자",
-      "code": "066570",
+      "name": "서진시스템",
+      "code": "178320",
+      "market": "코스닥",
+      "close": 35150,
+      "rate": 29.94,
+      "value": 2358
+    },
+    {
+      "name": "데스틴파워",
+      "code": "273940",
+      "market": "코스닥",
+      "close": 10890,
+      "rate": 23.89,
+      "value": 2337
+    },
+    {
+      "name": "LG씨엔에스",
+      "code": "064400",
       "market": "코스피",
-      "close": 170000,
-      "rate": -4.39,
-      "value": 1166
+      "close": 102800,
+      "rate": -3.11,
+      "value": 2309
+    },
+    {
+      "name": "SK스퀘어",
+      "code": "402340",
+      "market": "코스피",
+      "close": 707000,
+      "rate": 2.46,
+      "value": 2061
+    },
+    {
+      "name": "현대차",
+      "code": "005380",
+      "market": "코스피",
+      "close": 318000,
+      "rate": 2.25,
+      "value": 1972
+    },
+    {
+      "name": "엑스게이트",
+      "code": "356680",
+      "market": "코스닥",
+      "close": 27150,
+      "rate": 2.07,
+      "value": 1739
+    },
+    {
+      "name": "삼성에스디에스",
+      "code": "018260",
+      "market": "코스피",
+      "close": 295500,
+      "rate": -2.64,
+      "value": 1559
     },
     {
       "name": "다비오",
       "code": "0012G0",
       "market": "코스닥",
-      "close": 14750,
-      "rate": 9.58,
-      "value": 1132
+      "close": 16470,
+      "rate": 11.66,
+      "value": 1552
+    },
+    {
+      "name": "아주IB투자",
+      "code": "027360",
+      "market": "코스닥",
+      "close": 5170,
+      "rate": 3.19,
+      "value": 1386
     }
   ],
   "investor": {
     "frn": {
       "buy": [
         {
-          "name": "SK하이닉스",
-          "code": "000660",
-          "market": "코스피",
-          "amount": 4661
-        },
-        {
-          "name": "삼성전자",
-          "code": "005930",
-          "market": "코스피",
-          "amount": 1182
-        },
-        {
-          "name": "셀트리온",
-          "code": "068270",
-          "market": "코스피",
-          "amount": 424
-        },
-        {
-          "name": "안랩",
-          "code": "053800",
-          "market": "코스닥",
-          "amount": 269
-        },
-        {
           "name": "삼성SDI",
           "code": "006400",
           "market": "코스피",
-          "amount": 230
-        }
-      ],
-      "sell": [
-        {
-          "name": "삼성전자우",
-          "code": "005935",
-          "market": "코스피",
-          "amount": -1009
+          "amount": 1406
         },
         {
           "name": "삼성전기",
           "code": "009150",
           "market": "코스피",
-          "amount": -438
+          "amount": 520
         },
         {
-          "name": "LG전자",
-          "code": "066570",
+          "name": "효성중공업",
+          "code": "298040",
           "market": "코스피",
-          "amount": -263
+          "amount": 386
         },
         {
-          "name": "키움증권",
-          "code": "039490",
-          "market": "코스피",
-          "amount": -257
+          "name": "서진시스템",
+          "code": "178320",
+          "market": "코스닥",
+          "amount": 287
         },
         {
-          "name": "LG이노텍",
-          "code": "011070",
+          "name": "LIG디펜스앤에어로스페이스",
+          "code": "079550",
           "market": "코스피",
-          "amount": -173
+          "amount": 209
+        }
+      ],
+      "sell": [
+        {
+          "name": "삼성전자",
+          "code": "005930",
+          "market": "코스피",
+          "amount": -3680
+        },
+        {
+          "name": "SK하이닉스",
+          "code": "000660",
+          "market": "코스피",
+          "amount": -3410
+        },
+        {
+          "name": "삼성전자우",
+          "code": "005935",
+          "market": "코스피",
+          "amount": -1142
+        },
+        {
+          "name": "안랩",
+          "code": "053800",
+          "market": "코스닥",
+          "amount": -663
+        },
+        {
+          "name": "현대차",
+          "code": "005380",
+          "market": "코스피",
+          "amount": -240
         }
       ]
     },
     "ins": {
       "buy": [
         {
-          "name": "SK하이닉스",
-          "code": "000660",
+          "name": "삼성SDI",
+          "code": "006400",
           "market": "코스피",
-          "amount": 6912
+          "amount": 572
+        },
+        {
+          "name": "한화솔루션",
+          "code": "009830",
+          "market": "코스피",
+          "amount": 396
         },
         {
           "name": "삼성전자",
           "code": "005930",
           "market": "코스피",
-          "amount": 5904
+          "amount": 273
+        },
+        {
+          "name": "OCI홀딩스",
+          "code": "010060",
+          "market": "코스피",
+          "amount": 234
+        },
+        {
+          "name": "알테오젠",
+          "code": "196170",
+          "market": "코스닥",
+          "amount": 177
+        }
+      ],
+      "sell": [
+        {
+          "name": "SK하이닉스",
+          "code": "000660",
+          "market": "코스피",
+          "amount": -1831
         },
         {
           "name": "삼성전기",
           "code": "009150",
           "market": "코스피",
-          "amount": 1187
+          "amount": -1633
         },
         {
-          "name": "LIG디펜스앤에어로스페이스",
-          "code": "079550",
+          "name": "삼성전자우",
+          "code": "005935",
           "market": "코스피",
-          "amount": 842
+          "amount": -1246
         },
         {
-          "name": "셀트리온",
-          "code": "068270",
-          "market": "코스피",
-          "amount": 557
-        }
-      ],
-      "sell": [
-        {
-          "name": "삼성SDI",
-          "code": "006400",
-          "market": "코스피",
-          "amount": -265
-        },
-        {
-          "name": "엔키화이트햇",
-          "code": "0091L0",
+          "name": "안랩",
+          "code": "053800",
           "market": "코스닥",
-          "amount": -157
+          "amount": -441
         },
         {
-          "name": "한미반도체",
-          "code": "042700",
+          "name": "삼성에스디에스",
+          "code": "018260",
           "market": "코스피",
-          "amount": -132
-        },
-        {
-          "name": "삼성E&A",
-          "code": "028050",
-          "market": "코스피",
-          "amount": -117
-        },
-        {
-          "name": "삼성중공업",
-          "code": "010140",
-          "market": "코스피",
-          "amount": -109
+          "amount": -250
         }
       ]
     }
   },
   "week52": {
-    "high": [
-      {
-        "name": "소마젠",
-        "code": "950200",
-        "market": "코스닥",
-        "close": 5230,
-        "rate": 29.78
-      },
-      {
-        "name": "바이오톡스텍",
-        "code": "086040",
-        "market": "코스닥",
-        "close": 4235,
-        "rate": 29.91
-      }
-    ],
+    "high": [],
     "low": []
   },
   "volume_surge": [
     {
-      "name": "빅텍",
-      "code": "065450",
+      "name": "현우산업",
+      "code": "092300",
       "market": "코스닥",
-      "close": 2885,
-      "rate": 0.52,
-      "ratio": 3378
+      "close": 3715,
+      "rate": 12.58,
+      "ratio": 5726
     },
     {
-      "name": "흥구석유",
-      "code": "024060",
+      "name": "금양그린파워",
+      "code": "282720",
       "market": "코스닥",
-      "close": 9750,
-      "rate": 3.17,
-      "ratio": 3118
+      "close": 9460,
+      "rate": 8.49,
+      "ratio": 2583
     },
     {
-      "name": "GC메디아이",
-      "code": "032620",
-      "market": "코스닥",
-      "close": 4620,
-      "rate": 12.68,
-      "ratio": 1362
+      "name": "HD현대에너지솔루션",
+      "code": "322000",
+      "market": "코스피",
+      "close": 109200,
+      "rate": 26.98,
+      "ratio": 1603
     },
     {
-      "name": "KH바텍",
-      "code": "060720",
+      "name": "서진시스템",
+      "code": "178320",
       "market": "코스닥",
-      "close": 18730,
-      "rate": 15.12,
-      "ratio": 961
+      "close": 35150,
+      "rate": 29.94,
+      "ratio": 1047
     },
     {
-      "name": "아모텍",
-      "code": "052710",
-      "market": "코스닥",
-      "close": 12740,
-      "rate": -5.7,
-      "ratio": 921
+      "name": "한화솔루션",
+      "code": "009830",
+      "market": "코스피",
+      "close": 27200,
+      "rate": 19.82,
+      "ratio": 940
     }
   ],
   "limits": {
@@ -391,43 +376,43 @@
         "name": "제논",
         "code": "0158J0",
         "market": "코스닥",
-        "close": 29700,
-        "rate": 29.98
+        "close": 38600,
+        "rate": 29.97
       },
       {
-        "name": "유니온머티리얼",
-        "code": "047400",
-        "market": "코스피",
-        "close": 4625,
-        "rate": 29.92
+        "name": "서진시스템",
+        "code": "178320",
+        "market": "코스닥",
+        "close": 35150,
+        "rate": 29.94
+      },
+      {
+        "name": "플라즈맵",
+        "code": "405000",
+        "market": "코스닥",
+        "close": 2865,
+        "rate": 29.93
+      },
+      {
+        "name": "삼진엘앤디",
+        "code": "054090",
+        "market": "코스닥",
+        "close": 691,
+        "rate": 29.89
       },
       {
         "name": "파라택시스이더리움",
         "code": "290560",
         "market": "코스닥",
-        "close": 2245,
-        "rate": 29.92
+        "close": 2915,
+        "rate": 29.84
       },
       {
-        "name": "바이오톡스텍",
-        "code": "086040",
+        "name": "뉴온",
+        "code": "123840",
         "market": "코스닥",
-        "close": 4235,
-        "rate": 29.91
-      },
-      {
-        "name": "한국첨단솔루션",
-        "code": "223310",
-        "market": "코스닥",
-        "close": 2740,
-        "rate": 29.86
-      },
-      {
-        "name": "소마젠",
-        "code": "950200",
-        "market": "코스닥",
-        "close": 5230,
-        "rate": 29.78
+        "close": 2745,
+        "rate": 29.79
       }
     ],
     "down": [
@@ -435,8 +420,8 @@
         "name": "범양건영",
         "code": "002410",
         "market": "코스피",
-        "close": 63,
-        "rate": -96.74
+        "close": 42,
+        "rate": -33.33
       }
     ]
   }
